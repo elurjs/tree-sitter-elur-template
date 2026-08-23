@@ -1,5 +1,5 @@
 {
-  "name": "tree-sitter-nix-template",
+  "name": "tree-sitter-nix-js-template",
   "version": "1.0.0",
   "description": "Tree-sitter grammar for Nix.js html`` tagged templates",
   "main": "bindings/node",
@@ -15,7 +15,7 @@
   "author": "Deiver Vasquez",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/DeijoseDevelop/tree-sitter-nix-template.git"
+    "url": "git+https://github.com/DeijoseDevelop/tree-sitter-nix-js-template.git"
   },
   "scripts": {
     "generate": "tree-sitter generate",
@@ -27,8 +27,13 @@
   "tree-sitter": [
     {
       "scope": "inline.html.nixjs",
-      "injection-regex": "nixjs|nix-template|html",
-      "file-types": ["ts", "tsx", "js", "jsx"],
+      "injection-regex": "nixjs|nix-js-template|html",
+      "file-types": [
+        "ts",
+        "tsx",
+        "js",
+        "jsx"
+      ],
       "highlights": "queries/highlights.scm",
       "injections": "queries/injections.scm",
       "locals": "queries/locals.scm"

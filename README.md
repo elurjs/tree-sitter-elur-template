@@ -1,4 +1,4 @@
-# tree-sitter-nix-template
+# tree-sitter-nix-js-template
 
 Tree-sitter grammar for [Nix.js](https://nix-js.dev/) `html\`\`` tagged templates.
 
@@ -9,7 +9,7 @@ GitHub code viewer.
 ## Install
 
 ```bash
-npm install tree-sitter-nix-template
+npm install tree-sitter-nix-js-template
 ```
 
 ## Editor setup
@@ -19,9 +19,9 @@ npm install tree-sitter-nix-template
 ```lua
 -- Add to your nvim-treesitter config
 local parser_config = require("nvim-treesitter.parsers").get_parser_configs()
-parser_config.nix_template = {
+parser_config.nix_js_template = {
   install_info = {
-    url = "https://github.com/DeijoseDevelop/tree-sitter-nix-template",
+    url = "https://github.com/DeijoseDevelop/tree-sitter-nix-js-template",
     files = { "src/parser.c" },
   },
   filetype = "typescript",
@@ -33,8 +33,8 @@ parser_config.nix_template = {
 ```toml
 # ~/.config/helix/languages.toml
 [[grammar]]
-name = "nix_template"
-source = { git = "https://github.com/DeijoseDevelop/tree-sitter-nix-template", rev = "main" }
+name = "nix_js_template"
+source = { git = "https://github.com/DeijoseDevelop/tree-sitter-nix-js-template", rev = "main" }
 ```
 
 ### Zed

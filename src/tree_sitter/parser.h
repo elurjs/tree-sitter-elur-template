@@ -1,5 +1,5 @@
-#ifndef TREE_SITTER_NIX_TEMPLATE_H_
-#define TREE_SITTER_NIX_TEMPLATE_H_
+#ifndef TREE_SITTER_NIX_JS_TEMPLATE_H_
+#define TREE_SITTER_NIX_JS_TEMPLATE_H_
 
 typedef struct TSLanguage TSLanguage;
 
@@ -7,10 +7,10 @@ typedef struct TSLanguage TSLanguage;
 extern "C" {
 #endif
 
-const TSLanguage *tree_sitter_nix_template(void);
+const TSLanguage *tree_sitter_nix_js_template(void);
 
 #ifdef __cplusplus
 }
 #endif
 
-#endif  // TREE_SITTER_NIX_TEMPLATE_H_
+#endif  // TREE_SITTER_NIX_JS_TEMPLATE_H_

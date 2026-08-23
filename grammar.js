@@ -10,7 +10,7 @@
  * exist in the runtime.
  */
 module.exports = grammar({
-  name: "nix_template",
+  name: "nix_js_template",
 
   word: $ => $.identifier,
 
