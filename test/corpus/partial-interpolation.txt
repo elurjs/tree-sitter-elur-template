@@ -1,0 +1,35 @@
+==================================
+Partial Interpolation
+==================================
+html`<a class="btn ${size} ${color}" href=/x/${slug}>y</a>`
+---
+(source_file
+  (template_tag)
+  (template_string
+    (template_content
+      (html_element
+        (open_tag
+          (tag_name)
+          (attribute
+            (regular_attribute
+              (attribute_name)
+              (attribute_value
+                (quoted_string
+                  (string_chunk)
+                  (template_substitution
+                    (expression))
+                  (string_chunk)
+                  (template_substitution
+                    (expression)))))
+            (attr_space))
+          (attribute
+            (regular_attribute
+              (attribute_name)
+              (attribute_value
+                (bare_string
+                  (bare_chunk)
+                  (template_substitution
+                    (expression)))))))
+        (text)
+        (close_tag
+          (tag_name))))))

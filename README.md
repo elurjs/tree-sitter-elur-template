@@ -6,6 +6,10 @@ Provides syntax highlighting and structural parsing of Nix.js HTML tagged templa
 literals in **any** editor that supports Tree-sitter: Neovim, Helix, Zed, Emacs,
 GitHub code viewer.
 
+Parses elements, attributes (including `@event.modifier` bindings, `ref`/`show`/`hide`
+directives) and `${...}` substitutions **inside quoted and unquoted attribute values**
+(partial attribute interpolation, core ≥ 3.3).
+
 ## Install
 
 ```bash

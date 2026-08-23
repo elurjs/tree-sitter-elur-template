@@ -1,14 +1,16 @@
 ==================================
-Nested expressions in template
+Nested Expressions
 ==================================
 html`<p>${() => count.value}</p>`
 ---
 (source_file
+  (template_tag)
   (template_string
-    (html_element
-      (open_tag
-        (tag_name))
-      (template_substitution
-        (expression))
-      (close_tag
-        (tag_name)))))
+    (template_content
+      (html_element
+        (open_tag
+          (tag_name))
+        (template_substitution
+          (expression))
+        (close_tag
+          (tag_name))))))

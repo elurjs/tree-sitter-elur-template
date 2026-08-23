@@ -1,0 +1,41 @@
+{
+  "grammars": [
+    {
+      "name": "nix-js-template",
+      "camelcase": "NixJsTemplate",
+      "scope": "inline.html.nixjs",
+      "path": ".",
+      "file-types": [
+        "ts",
+        "tsx",
+        "js",
+        "jsx"
+      ],
+      "highlights": "queries/highlights.scm",
+      "injections": "queries/injections.scm",
+      "locals": "queries/locals.scm",
+      "injection-regex": "nixjs|nix-js-template|html"
+    }
+  ],
+  "metadata": {
+    "version": "1.0.0",
+    "license": "MIT",
+    "description": "Tree-sitter grammar for Nix.js html`` tagged templates",
+    "authors": [
+      {
+        "name": "Deiver Vasquez"
+      }
+    ],
+    "links": {
+      "repository": "git+https://github.com/DeijoseDevelop/tree-sitter-nix-js-template.git"
+    }
+  },
+  "bindings": {
+    "c": true,
+    "go": true,
+    "node": true,
+    "python": true,
+    "rust": true,
+    "swift": true
+  }
+}

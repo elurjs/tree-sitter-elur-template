@@ -1,17 +1,23 @@
 ==================================
-Self-closing void element
+Void Elements
 ==================================
 html`<br /><img src="x.png" />`
 ---
 (source_file
+  (template_tag)
   (template_string
-    (html_element
-      (open_tag
-        (tag_name)))
-    (html_element
-      (open_tag
-        (tag_name)
-        (attribute
-          (regular_attribute
-            (attribute_name)
-            (attribute_value)))))))
+    (template_content
+      (html_element
+        (void_element
+          (void_tag_name))))
+    (template_content
+      (html_element
+        (void_element
+          (void_tag_name)
+          (attribute
+            (regular_attribute
+              (attribute_name)
+              (attribute_value
+                (quoted_string
+                  (string_chunk))))
+            (attr_space)))))))

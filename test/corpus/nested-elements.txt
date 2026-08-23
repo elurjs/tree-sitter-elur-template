@@ -1,18 +1,20 @@
 ==================================
-Nested elements
+Nested Elements
 ==================================
 html`<div><span>inner</span></div>`
 ---
 (source_file
+  (template_tag)
   (template_string
-    (html_element
-      (open_tag
-        (tag_name))
+    (template_content
       (html_element
         (open_tag
           (tag_name))
-        (text)
+        (html_element
+          (open_tag
+            (tag_name))
+          (text)
+          (close_tag
+            (tag_name)))
         (close_tag
-          (tag_name)))
-      (close_tag
-        (tag_name)))))
+          (tag_name))))))

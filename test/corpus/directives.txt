@@ -1,18 +1,26 @@
 ==================================
-Directive attributes (ref, show, hide)
+Directives
 ==================================
 html`<input ref=${inputRef} show=${() => visible.value} />`
 ---
 (source_file
+  (template_tag)
   (template_string
-    (html_element
-      (open_tag
-        (tag_name)
-        (attribute
-          (directive_attribute
-            (template_substitution
-              (expression))))
-        (attribute
-          (directive_attribute
-            (template_substitution
-              (expression))))))))
+    (template_content
+      (html_element
+        (void_element
+          (void_tag_name)
+          (attribute
+            (directive_attribute
+              (attribute_value
+                (bare_string
+                  (template_substitution
+                    (expression)))))
+            (attr_space))
+          (attribute
+            (directive_attribute
+              (attribute_value
+                (bare_string
+                  (template_substitution
+                    (expression)))))
+            (attr_space)))))))
