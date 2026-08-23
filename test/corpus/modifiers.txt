@@ -1,0 +1,16 @@
+==================================
+Key modifier on keydown
+==================================
+html`<input @keydown.enter="submit" />`
+---
+(source_file
+  (template_string
+    (html_element
+      (open_tag
+        (tag_name)
+        (attribute
+          (event_binding
+            (event_name)
+            (modifier
+              (modifier_name)))
+          (attribute_value))))))

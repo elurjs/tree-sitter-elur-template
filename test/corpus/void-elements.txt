@@ -1,0 +1,17 @@
+==================================
+Self-closing void element
+==================================
+html`<br /><img src="x.png" />`
+---
+(source_file
+  (template_string
+    (html_element
+      (open_tag
+        (tag_name)))
+    (html_element
+      (open_tag
+        (tag_name)
+        (attribute
+          (regular_attribute
+            (attribute_name)
+            (attribute_value)))))))

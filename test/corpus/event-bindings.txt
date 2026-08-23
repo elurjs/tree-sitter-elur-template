@@ -1,0 +1,21 @@
+==================================
+Event binding with modifiers
+==================================
+html`<button @click.prevent.stop="handler">Click</button>`
+---
+(source_file
+  (template_string
+    (html_element
+      (open_tag
+        (tag_name)
+        (attribute
+          (event_binding
+            (event_name)
+            (modifier
+              (modifier_name))
+            (modifier
+              (modifier_name)))
+          (attribute_value)))
+      (text)
+      (close_tag
+        (tag_name)))))

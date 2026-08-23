@@ -1,0 +1,13 @@
+==================================
+Basic html template
+==================================
+html`<div>Hello</div>`
+---
+(source_file
+  (template_string
+    (html_element
+      (open_tag
+        (tag_name))
+      (text)
+      (close_tag
+        (tag_name)))))

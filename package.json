@@ -1,0 +1,47 @@
+{
+  "name": "tree-sitter-nix-template",
+  "version": "1.0.0",
+  "description": "Tree-sitter grammar for Nix.js html`` tagged templates",
+  "main": "bindings/node",
+  "types": "bindings/node",
+  "keywords": [
+    "tree-sitter",
+    "nix-js",
+    "html",
+    "tagged-template",
+    "grammar"
+  ],
+  "license": "MIT",
+  "author": "Deiver Vasquez",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DeijoseDevelop/tree-sitter-nix-template.git"
+  },
+  "scripts": {
+    "generate": "tree-sitter generate",
+    "test": "tree-sitter test",
+    "parse": "tree-sitter parse",
+    "build:wasm": "tree-sitter build --wasm",
+    "ci": "npm run generate && npm run test"
+  },
+  "tree-sitter": [
+    {
+      "scope": "inline.html.nixjs",
+      "injection-regex": "nixjs|nix-template|html",
+      "file-types": ["ts", "tsx", "js", "jsx"],
+      "highlights": "queries/highlights.scm",
+      "injections": "queries/injections.scm",
+      "locals": "queries/locals.scm"
+    }
+  ],
+  "dependencies": {
+    "node-addon-api": "^8.0.0",
+    "node-gyp-build": "^4.8.0"
+  },
+  "devDependencies": {
+    "tree-sitter-cli": "^0.24.0",
+    "tree-sitter-javascript": "^0.23.0",
+    "tree-sitter-typescript": "^0.23.0",
+    "tree-sitter-html": "^0.23.0"
+  }
+}
