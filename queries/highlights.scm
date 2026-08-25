@@ -1,9 +1,10 @@
-; queries/highlights.scm — Coloreado para Nix.js html`` templates
+; queries/highlights.scm — Coloreado para Nix.js html`` y raw(``) templates
 ;
 ; Convención de capturas: https://tree-sitter.github.io/tree-sitter/highlighting
 
 ; ── Tags ──────────────────────────────────────────────────────────────
 (template_tag) @keyword.function
+(raw_function_tag) @keyword.function
 
 (tag_name) @tag
 (close_tag (tag_name) @tag)

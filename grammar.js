@@ -1,13 +1,14 @@
 /**
  * grammar.js — Tree-sitter grammar for Nix.js html`` tagged templates.
  *
- * Recognizes `html\`...\`` tagged template literals and parses the inner HTML
- * content: elements, attributes (including @event.modifier bindings and
- * ref/show/hide directives), text, comments, and ${...} substitutions.
+ * Recognizes `html\`...\`` tagged template literals and `raw(\`...\`)` function
+ * calls wrapping template literals, and parses the inner HTML content: elements,
+ * attributes (including @event.modifier bindings and ref/show/hide directives),
+ * text, comments, and ${...} substitutions.
  *
- * Only the `html` tag is supported (the sole tagged template in the Nix.js
- * runtime). `raw` is a function, not a tagged template, and `ui`/`svg` do not
- * exist in the runtime.
+ * `html` is a tagged template (html\`...\`); `raw` is a function that takes a
+ * template literal argument (raw(\`...\`)). Both are treated identically — the
+ * inner HTML content gets the same parsing and highlighting.
  */
 module.exports = grammar({
   name: "nix_js_template",
@@ -18,12 +19,24 @@ module.exports = grammar({
     source_file: $ => repeat($._template),
 
     // ── Tagged template ────────────────────────────────────────────────
-    _template: $ => seq(
-      field("tag", $.template_tag),
-      field("content", $.template_string),
+    // html`...` is a tagged template; raw(`...`) is a function call wrapping
+    // a template literal. Both share the same template_string rule so the
+    // inner HTML content is parsed identically.
+    _template: $ => choice(
+      seq(
+        field("tag", $.template_tag),
+        field("content", $.template_string),
+      ),
+      seq(
+        field("tag", $.raw_function_tag),
+        "(",
+        field("content", $.template_string),
+        ")",
+      ),
     ),
 
     template_tag: $ => "html",
+    raw_function_tag: $ => "raw",
 
     template_string: $ => seq(
       "`",

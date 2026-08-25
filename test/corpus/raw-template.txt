@@ -1,0 +1,74 @@
+===
+Name: raw function-wrapped template
+===
+raw(`<div>Hello</div>`)
+---
+
+(source_file
+  (raw_function_tag)
+  (template_string
+    (template_content
+      (html_element
+        (open_tag
+          (tag_name))
+        (text)
+        (close_tag
+          (tag_name))))))
+
+===
+Name: raw with nested elements
+===
+raw(`
+  <section>
+    <p>${value}</p>
+  </section>
+`)
+---
+
+(source_file
+  (raw_function_tag)
+  (template_string
+    (template_content
+      (text))
+    (template_content
+      (html_element
+        (open_tag
+          (tag_name))
+        (text)
+        (html_element
+          (open_tag
+            (tag_name))
+          (template_substitution
+            (expression))
+          (close_tag
+            (tag_name)))
+        (text)
+        (close_tag
+          (tag_name))))
+    (template_content
+      (text))))
+
+===
+Name: raw with event bindings
+===
+raw(`<button @click.prevent="handler">Click</button>`)
+---
+
+(source_file
+  (raw_function_tag)
+  (template_string
+    (template_content
+      (html_element
+        (open_tag
+          (tag_name)
+          (attribute
+            (event_binding
+              (event_name)
+              (modifier
+                (modifier_name))
+              (attribute_value
+                (quoted_string
+                  (string_chunk))))))
+        (text)
+        (close_tag
+          (tag_name))))))
