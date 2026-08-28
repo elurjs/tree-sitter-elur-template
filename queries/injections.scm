@@ -8,15 +8,15 @@
 (call_expression
   function: (identifier) @tag_name
   (#eq? @tag_name "html")
-  arguments: (template_string) @nix_template)
+  arguments: (template_string) @elur_template)
 
 ; raw(`...`) — función que envuelve un template literal
 (call_expression
   function: (identifier) @tag_name
   (#eq? @tag_name "raw")
-  arguments: (arguments (template_string) @nix_template))
+  arguments: (arguments (template_string) @elur_template))
 
 ; También cubre el caso donde html se usa sin paréntesis (tagged template directo)
 (template_string
   (#has-parent? "template")
-  ) @nix_template
+  ) @elur_template

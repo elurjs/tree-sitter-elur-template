@@ -1,5 +1,5 @@
 /**
- * grammar.js — Tree-sitter grammar for Nix.js html`` tagged templates.
+ * grammar.js — Tree-sitter grammar for Elur html`` tagged templates.
  *
  * Recognizes `html\`...\`` tagged template literals and `raw(\`...\`)` function
  * calls wrapping template literals, and parses the inner HTML content: elements,
@@ -11,7 +11,7 @@
  * inner HTML content gets the same parsing and highlighting.
  */
 module.exports = grammar({
-  name: "nix_js_template",
+  name: "elur_template",
 
   word: $ => $.identifier,
 

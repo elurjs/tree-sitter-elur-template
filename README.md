@@ -1,8 +1,8 @@
-# tree-sitter-nix-js-template
+# tree-sitter-elur-template
 
-Tree-sitter grammar for [Nix.js](https://nix-js.dev/) `html\`\`` tagged templates.
+Tree-sitter grammar for [Elur](https://elur.dev/) `html\`\`` tagged templates.
 
-Provides syntax highlighting and structural parsing of Nix.js HTML tagged template
+Provides syntax highlighting and structural parsing of Elur HTML tagged template
 literals in **any** editor that supports Tree-sitter: Neovim, Helix, Zed, Emacs,
 GitHub code viewer.
 
@@ -13,7 +13,7 @@ directives) and `${...}` substitutions **inside quoted and unquoted attribute va
 ## Install
 
 ```bash
-npm install tree-sitter-nix-js-template
+npm install tree-sitter-elur-template
 ```
 
 ## Editor setup
@@ -23,9 +23,9 @@ npm install tree-sitter-nix-js-template
 ```lua
 -- Add to your nvim-treesitter config
 local parser_config = require("nvim-treesitter.parsers").get_parser_configs()
-parser_config.nix_js_template = {
+parser_config.elur_template = {
   install_info = {
-    url = "https://github.com/DeijoseDevelop/tree-sitter-nix-js-template",
+    url = "https://github.com/elurjs/tree-sitter-elur-template",
     files = { "src/parser.c" },
   },
   filetype = "typescript",
@@ -37,8 +37,8 @@ parser_config.nix_js_template = {
 ```toml
 # ~/.config/helix/languages.toml
 [[grammar]]
-name = "nix_js_template"
-source = { git = "https://github.com/DeijoseDevelop/tree-sitter-nix-js-template", rev = "main" }
+name = "elur_template"
+source = { git = "https://github.com/elurjs/tree-sitter-elur-template", rev = "main" }
 ```
 
 ### Zed

@@ -1,4 +1,4 @@
-; queries/locals.scm — Scopes locales para Nix.js templates
+; queries/locals.scm — Scopes locales para Elur templates
 ;
 ; Define scopes para navegación de símbolos y renombrado en editores.
 

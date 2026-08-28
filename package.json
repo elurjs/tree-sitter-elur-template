@@ -1,12 +1,12 @@
 {
-  "name": "tree-sitter-nix-js-template",
+  "name": "tree-sitter-elur-template",
   "version": "1.1.0",
-  "description": "Tree-sitter grammar for Nix.js html`` and raw(``) templates",
+  "description": "Tree-sitter grammar for Elur html`` and raw(``) templates",
   "main": "bindings/node",
   "types": "bindings/node",
   "keywords": [
     "tree-sitter",
-    "nix-js",
+    "elur",
     "html",
     "tagged-template",
     "grammar"
@@ -15,7 +15,7 @@
   "author": "Deiver Vasquez",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/DeijoseDevelop/tree-sitter-nix-js-template.git"
+    "url": "git+https://github.com/elurjs/tree-sitter-elur-template.git"
   },
   "scripts": {
     "generate": "tree-sitter generate",
@@ -26,8 +26,8 @@
   },
   "tree-sitter": [
     {
-      "scope": "inline.html.nixjs",
-      "injection-regex": "nixjs|nix-js-template|html",
+      "scope": "inline.html.elur",
+      "injection-regex": "elur|elur-template|html",
       "file-types": [
         "ts",
         "tsx",

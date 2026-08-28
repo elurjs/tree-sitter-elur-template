@@ -1,9 +1,9 @@
 {
   "grammars": [
     {
-      "name": "nix-js-template",
-      "camelcase": "NixJsTemplate",
-      "scope": "inline.html.nixjs",
+      "name": "elur-template",
+      "camelcase": "ElurTemplate",
+      "scope": "inline.html.elur",
       "path": ".",
       "file-types": [
         "ts",
@@ -14,20 +14,20 @@
       "highlights": "queries/highlights.scm",
       "injections": "queries/injections.scm",
       "locals": "queries/locals.scm",
-      "injection-regex": "nixjs|nix-js-template|html"
+      "injection-regex": "elur|elur-template|html"
     }
   ],
   "metadata": {
     "version": "1.0.0",
     "license": "MIT",
-    "description": "Tree-sitter grammar for Nix.js html`` tagged templates",
+    "description": "Tree-sitter grammar for Elur html`` tagged templates",
     "authors": [
       {
         "name": "Deiver Vasquez"
       }
     ],
     "links": {
-      "repository": "git+https://github.com/DeijoseDevelop/tree-sitter-nix-js-template.git"
+      "repository": "git+https://github.com/elurjs/tree-sitter-elur-template.git"
     }
   },
   "bindings": {

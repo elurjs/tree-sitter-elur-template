@@ -1,4 +1,4 @@
-; queries/highlights.scm — Coloreado para Nix.js html`` y raw(``) templates
+; queries/highlights.scm — Coloreado para Elur html`` y raw(``) templates
 ;
 ; Convención de capturas: https://tree-sitter.github.io/tree-sitter/highlighting
 
